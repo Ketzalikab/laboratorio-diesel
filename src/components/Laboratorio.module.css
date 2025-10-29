@@ -1,0 +1,133 @@
+.laboratorio {
+  display: flex;
+ 
+  justify-content: space-around; 
+  gap: 2rem; 
+  
+  height: 80vh; 
+  background-color: #F4F4F4;
+  padding-top: 5rem;
+}
+
+
+.textContainer {
+  display: flex;
+  flex-direction: column; 
+  align-items: flex-start; 
+  flex: 1; 
+  font-size: 2rem;
+  padding-left: 5rem;
+  padding-right: 2rem;
+  padding-top: 9rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  font-family: 'Oswald-Medium';
+}
+
+.containerImage {
+  position: relative;
+  flex: 1; 
+  display: flex;
+overflow: hidden;
+ 
+}
+
+.eslogan {
+  font-size: 1.8rem;
+  color: #666666;
+  text-align: left;
+  
+  margin-bottom: 2.5rem; 
+  font-family: 'Oswald-Light';
+}
+  
+  
+  
+  
+  .whatsappButton {
+  background-color: black; 
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  font-size: 1.8rem;
+  font-family:  'Oswald-Medium';
+ 
+}
+
+.whatsappButton:hover {
+  background-color: grey; 
+}
+
+
+
+.labImage{
+  object-fit: cover;
+  object-position: right center;
+}
+
+.contactLink {
+  color: inherit; 
+  text-decoration: none; 
+}
+
+.contactLink:hover {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+  .laboratorio {
+    flex-direction: column; 
+    text-align: center; 
+     height: auto;     
+    min-height: auto;  
+    padding: 5rem 1rem;
+    
+  }
+  
+   
+
+  .textContainer {
+    align-items: center;
+    order: 2; 
+    padding-left: 2rem;
+    font-size: 1.5rem;
+    padding-top: 0rem;
+    margin-bottom: 1rem;
+  }
+
+  .containerImage {
+     order: 1; 
+    margin-bottom: 1rem; 
+    flex: none;
+    width: 90%;       
+    height: 300px;    
+    margin-left: auto;   
+    margin-right: auto;
+    position: relative;
+  
+  }
+ 
+  .labImage{
+    object-position: center;
+  }
+  .eslogan {
+    text-align: center; 
+    font-size: 1.8rem;
+    padding-top: 1.5rem;
+  }
+
+  .whatsappButton {
+  background-color: black; 
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  font-size: 1.5rem;
+}
+}
+

@@ -1,0 +1,113 @@
+.containerYBeneficios {
+  display: flex;
+  align-items: center; 
+  width: 100%;
+  gap: 4rem;
+  padding: 6rem
+   2rem;
+  background-color: #F4F4F4;
+}
+
+.containerTex {
+  flex: 1;
+  display: flex;
+font-size: 1.5rem;
+  gap: 15px;
+  justify-content: start; 
+  padding-top: 0rem;
+  padding-left: 15rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+   font-family: 'Oswald-Medium';
+
+}
+
+
+.beneficiosContainer {
+  flex: 1; 
+  display: flex;
+  flex-direction: column; 
+  justify-content: center;
+}
+
+
+.listabeneficios {
+  
+  list-style-type: none;
+  padding: 0;
+  margin: 0; 
+}
+
+.beneficiosItem {
+
+  display: flex;         
+  align-items: center;  
+  gap: 1rem;
+
+  font-size: 1.5rem; 
+  line-height: 1.5;
+  margin-bottom: 1.8rem;
+  color: black;
+ 
+
+}
+
+
+.textoBeneficio {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Oswald-Medium';
+}
+
+.beneficiosItem strong {
+  color: black;
+  margin-bottom: 0.25rem; 
+   font-family: 'Oswald-Medium';
+}
+
+.beneficiosItem p {
+  margin: 0; 
+  color: black;
+  font-size: 1.5rem;
+  font-family: 'Oswald-Light';
+}
+@media (max-width: 1300px) {
+
+  .containerYBeneficios {
+    flex-direction: column;
+    padding: 2rem 1rem; 
+    gap: 2rem;
+  }
+
+  
+  .containerTex {
+
+    padding-left: 0; 
+    
+    font-size: 1.5rem; 
+    text-align: center;
+    justify-content: center; 
+  }
+
+
+  .beneficiosContainer {
+    width: 100%;
+  }
+
+  .listabeneficios {
+    padding: 0 1rem; 
+  }
+
+
+  .beneficiosItem {
+    font-size: 1.5rem; 
+    line-height: 1.4;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.5rem;
+  }
+
+  .beneficiosItem p {
+    font-size: 1.5rem;
+  }
+}

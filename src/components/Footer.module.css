@@ -1,0 +1,146 @@
+.footer {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;  
+  
+
+  padding: 6rem 45px 45px 45px; 
+  background-color: white;   
+  position: relative; 
+}
+.footerContent {
+  display: flex;
+  flex-wrap: wrap; 
+  width: 100%;
+  max-width: 1300px; 
+
+
+  justify-content: center; 
+  
+ 
+  gap: 2rem;
+}
+
+.banerInfo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between; 
+  align-items: center;
+  
+  width: 90%;
+  max-width: 1300px; 
+  
+  background-color: black; 
+  color: white; 
+  
+  padding: 2rem 3rem;
+  border-radius: 15px;
+  
+gap:1rem;
+  margin-top: -10rem; 
+  margin-bottom: 3rem; 
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.banerTexto p {
+  margin: 0;
+  line-height: 1.5;
+    font-family: 'Oswald-Light';
+}
+
+.banerTexto p:first-child {
+  font-size: 1.3rem;
+
+   font-family: 'Oswald-Medium';
+}
+
+
+.banerInfo .whatsappButton {
+  background-color: white; 
+  color: black; 
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: 'Oswald-Medium';
+}
+
+.logoContainerFooter
+.eslogan
+.contacto {
+      flex-shrink: 1;
+    flex-basis: 280px;
+      padding: 2px;
+      box-sizing: border-box;
+    
+}
+
+
+
+.eslogan{
+      font-size: 1.8rem;
+      color:grey;
+      text-align: center;
+      padding-top: 4rem;
+       font-family: 'Oswald-Light';
+}
+
+.contacto{
+      font-size: .8rem;
+      color:black;
+      text-align: center;
+      font-family: 'Oswald-Medium';
+       padding-top: 4rem;
+      
+}
+
+.redes{
+ display: flex;
+
+ justify-content: center;
+
+ gap: 10px;
+ margin-top: 10px;
+
+}
+.redes a {
+      display: inline-block
+}
+.whatsappButton {
+  background-color: #25D366; 
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+
+@media (max-width: 1400px) {
+ .footerContent {
+    flex-direction: column;
+    align-items: center; 
+    gap: 1rem; 
+  }
+
+  .logoContainerFooter
+.eslogan
+.contacto  {
+    flex: 1 1 100%; 
+    text-align: center;
+    
+  }
+  .eslogan{
+       font-size: 1.6rem;
+       padding-top: 1rem;
+  }
+.contacto {
+       font-size: .6rem;
+       padding-top: 1.5rem;
+}
+  .redes {
+   justify-content: center;
+  }
+}

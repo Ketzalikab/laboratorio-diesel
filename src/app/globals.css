@@ -1,0 +1,49 @@
+@font-face {
+  font-family: 'Oswald-Medium';
+  src: url('/font/Oswald-Medium.ttf') format('truetype');
+  font-weight: 900;  
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Oswald-Light';
+  src: url('/font/Oswald-Light.ttf') format('truetype');
+  font-weight: 100 900; /* Especifica los rangos de peso si es una fuente variable */
+  font-style: normal;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Robot-variableF', Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+

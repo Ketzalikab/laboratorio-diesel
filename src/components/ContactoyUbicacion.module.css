@@ -1,0 +1,120 @@
+.contactoyUbicacion {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  padding: 4rem 2rem;
+  width: 100%;
+}
+
+.contactoyUbicacion h1 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  font-family: 'Oswald-Medium';
+}
+
+
+.contentWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1200px;
+  gap: 3rem;
+}
+
+
+.mapContainer {
+  flex: 1; 
+  min-width: 300px; 
+  min-height: 450px; 
+  border-radius: 8px;
+  overflow: hidden; 
+}
+
+
+.infoContainer {
+  flex: 1; 
+  min-width: 300px;
+  display: flex;
+  flex-direction: column; 
+  gap: 1.5rem; 
+  font-family: 'Oswald-Medium';
+}
+
+.direccion {
+  font-size: 1.1rem;
+  color: black;
+  padding-bottom: 1rem;
+ 
+}
+
+
+.infoItem {
+  display: flex;
+  align-items: center; 
+  gap: 1rem; 
+}
+
+.infoText {
+  display: flex;
+  flex-direction: column; 
+}
+.infoItem p {
+  margin: 0; 
+  font-size: 1.1rem;
+  color: black;
+  line-height: 1.6;
+}
+
+.whatsappButton {
+  background-color: black; 
+  color: white;
+  padding: 10px 40px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-top: 1rem; 
+  align-self: flex-start; 
+  text-align: center;
+   font-family: 'Oswald-Medium';
+}
+
+
+.whatsappButton:hover {
+  background-color: grey; 
+}
+
+
+@media (max-width: 768px) {
+  .contentWrapper {
+    flex-direction: column; 
+    align-items: center;
+  }
+
+  .mapContainer {
+   
+    min-height: 350px;
+    width: 100%;
+  }
+  
+  .infoContainer {
+ 
+    align-items: center;
+    width: 100%;
+  }
+
+  .direccion {
+    text-align: center;
+  }
+
+  .infoItem {
+    flex-direction: column; 
+    align-items: center; 
+    text-align: center;
+  }
+
+  .whatsappButton {
+    align-self: center; 
+  }
+}

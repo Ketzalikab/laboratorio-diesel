@@ -1,0 +1,140 @@
+.servicios {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 2rem;
+  width: 100%;
+ background-color: white
+  
+ 
+}
+
+.servicios {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: black;
+}
+.servicios h1 {
+  font-size: 2.8rem;
+  margin-bottom: 3rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  font-family: 'Oswald-Medium';
+}
+
+
+.serviciosContainer {
+  display: flex;
+  justify-content: center; 
+  gap: 1rem; 
+  width: 100%;
+  margin-bottom: 3rem; 
+}
+
+
+.tallerMecanico,
+.laboratorioInyeccion,
+.refacciones {
+  flex: 1; 
+  max-width: 350px; 
+}
+
+
+.containerImage {
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  padding: 2rem;
+  border-radius: 10px;
+
+ background-color: white;
+  height: 100%; 
+ 
+}
+
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+   background-color: white;
+   margin-top: 2rem;
+   width: 110%;
+
+}
+
+.textContainer p {
+  text-align:left;
+    font-family: 'Oswald-Light';
+}
+
+.textContainer h2 {
+  font-size: 2rem;
+  margin-top: 1rem;
+ margin-bottom: 1rem;
+  
+  color: black;
+  font-family: 'Oswald-Medium';
+}
+
+/* 6. Estilos para las listas */
+.listaServiciosTaller,
+.listaServiciosInyeccion,
+.listaServiciosRefacciones {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin-top: 1rem;
+ 
+}
+
+.serviciosItem {
+  margin-bottom: 0.5rem;
+  display: flex;
+  gap: 0.5rem;
+  color:#606060;
+  margin-bottom: 1rem;
+   
+
+}
+
+/* Opcional: Añadir un tick a las listas */
+.serviciosItem::before {
+  content: '✓';
+  color: black;
+}
+
+/* Estilo para el botón "Leer más" */
+.leerMas {
+  margin-top: auto; /* Empuja el botón "Leer más" al final de la tarjeta */
+  padding-top: 1rem;
+  font-weight: bold;
+  color: black;
+  text-decoration: none;
+  font-size: 1.3rem;
+}
+
+/* Estilo para el botón de WhatsApp */
+.whatsappButton {
+  background-color: #25D366; 
+  color: black;
+  padding: 10px 40px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* --- Responsive para Móvil --- */
+@media (max-width: 1204px) {
+  .serviciosContainer {
+    flex-direction: column; /* Apila las columnas verticalmente */
+    align-items: center; /* Centra las tarjetas */
+  }
+
+  .servicios h1 {
+  font-size: 2.5rem;
+text-align: center;
+ 
+}
+}
