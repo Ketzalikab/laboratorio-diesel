@@ -1,133 +1,94 @@
-.containerYBeneficios {
-  display: flex;
-  align-items: center; 
+/* --- Estilos Principales --- */
+.proceso {
+  padding: 4rem 2rem;
+  background-color: #FAFAFA; /* Un fondo claro */
   width: 100%;
-  gap: 4rem;
-  padding: 6rem
-   2rem;
-  background-color: #F4F4F4;
-  margin-bottom: 6rem;
 }
 
-.containerTex {
-  flex: 1;
-  display: flex;
-font-size: 2.5rem;
-  gap: 15px;
-  justify-content: start; 
-  padding-top: 0rem;
-  padding-left: 15rem;
+.proceso h1 {
+  text-align: center;
+  margin-bottom: 20px; 
+  font-size: 2.5rem;
   font-family: 'Oswald-Medium';
- 
-
 }
 
-.beneficiosContainer {
-  flex: 1; 
-  display: flex;
-  flex-direction: column; 
-  justify-content: center;
-}
-
-
-.listabeneficios {
-  
-  list-style-type: none;
-  padding: 0;
-  margin: 0; 
-}
-
-.beneficiosItem {
-
-  display: flex;         
-  align-items: center;  
-  gap: 1rem;
-
-  font-size: 1.5rem; 
-  line-height: 1.5;
-  margin-bottom: 1.8rem;
-  color: black;
+.intro {
+  text-align: center;
+  font-size: 1.5rem;
   font-family: 'Oswald-Light';
+  max-width: 800px;
+  margin: 0 auto 40px auto; 
+  line-height: 1.6;
 }
 
-
-.textoBeneficio {
-  display: flex;
-  flex-direction: column;
+/* --- El Grid de 3 Columnas --- */
+.procesoGrid {
+  display: grid;
+  /* Crea 3 columnas de igual tamaño */
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 30px; /* Espacio entre las tarjetas */
+  margin-bottom: 3rem;
 }
 
-.beneficiosItem strong {
+/* --- La Tarjeta de cada Paso --- */
+.procesoCard {
+  background: #FFFFFF;
+  border-radius: 10px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  position: relative; /* Clave para el número de fondo */
+  overflow: hidden; /* Para que el número no se salga */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.procesoCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* --- El Número de Fondo (El detalle novedoso) --- */
+.procesoNumero {
+  font-size: 4.5rem;
+  font-family: 'Oswald-Medium';
+ color: #FBC02D;
+ opacity: 0.6;
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  z-index: 1; /* Detrás del texto */
+  line-height: 1;
+}
+
+/* --- Título y Texto de la Tarjeta --- */
+.procesoTitulo {
+  font-size: 1.5rem;
+  font-family: 'Oswald-Medium';
+  color: #333;
+  margin-bottom: 15px;
+  position: relative; /* Para estar sobre el número */
+  z-index: 2;
+}
+
+.procesoCard p {
+  font-family: 'Oswald-Light';
+  font-size: 1.3rem;
+  line-height: 1.6;
   color: black;
-  margin-bottom: 0.25rem; 
+  position: relative; /* Para estar sobre el número */
+  z-index: 2;
 }
 
-.beneficiosItem p {
-  margin: 0; 
-  color: black;
-  font-size: 1.1rem;
+/* --- Responsivo --- */
+@media (max-width: 1024px) {
+  /* En tablets, pasamos a 2 columnas */
+  .procesoGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
-
-
-
-  .whatsappButton {
-  background-color: black; 
-  color: white;
-  padding: 10px 20px;
-  border-radius: 20px;
-  text-decoration: none;
-  font-weight: bold;
-  transition: background-color 0.3s ease;
-  font-size: 1.8rem;
-}
-
-.whatsappButton:hover {
-  background-color: gray; 
-}
-
-@media (max-width: 1300px) {
-
-  /* 1. Apila las columnas principales */
-  .containerYBeneficios {
-    flex-direction: column;
-    padding: 2rem 1rem; /* Reduce el padding */
-    gap: 2rem;
-  }
-
-  /* 2. Arregla la columna de texto (¡la más importante!) */
-  .containerTex {
-    /* ¡Resetea el padding que rompe el layout! */
-    padding-left: 0; 
-    
-    font-size: 1.8rem; /* Reduce el tamaño de fuente */
-    text-align: center;
-    justify-content: center; /* Centra el texto */
-    width: 90%;
-  }
-
-  /* 3. Asegura que el contenedor de beneficios ocupe el ancho */
-  .beneficiosContainer {
-    width: 90%;
-  }
-
-  /* 4. Ajusta la lista */
-  .listabeneficios {
-    padding: 0 1rem; /* Evita que el texto toque los bordes */
-  }
-
-  /* 5. Ajusta los ítems de la lista */
-  .beneficiosItem {
-    font-size: 1.5rem; /* Reduce la fuente */
-    line-height: 1.4;
-      font-size: 1.5rem; 
-    line-height: 1.4;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 0.5rem;
-  }
-
-  .beneficiosItem p {
-    font-size: 1rem;
+@media (max-width: 768px) {
+  /* En móviles, pasamos a 1 columna */
+  .procesoGrid {
+    grid-template-columns: 1fr;
   }
 }

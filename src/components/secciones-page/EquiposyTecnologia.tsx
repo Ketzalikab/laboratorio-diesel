@@ -15,8 +15,8 @@ export default function EquiposyTecnologia () {
                     <Image
                     src="/inyectores1.jpeg"
                     alt= "Taller Mecanico"
-                       width={325}
-                    height={405}
+                       width={350}
+                    height={480}
                     ></Image>
                     <div className={styles.textContainer}>
                     
@@ -32,35 +32,17 @@ export default function EquiposyTecnologia () {
               <div className={styles.laboratorioInyeccion}>
                 <div className={styles.containerImage}>
                     <Image
-                    src="/inyectores2.jpeg"
+                    src="/imagenes.jpeg"
                     alt= "Laboratorio de Inyeccion"
-                    width={325}
-                    height={325}
+                    width={350}
+                    height={480}
                     ></Image>
                     <div className={styles.textContainer}>
                        
-                        <h2>Bancos de prueba </h2>
+                        <h2>Bancos de prueba y calibración </h2>
                         
-                        <p>Contamos con bancos de prueba para inyectores y bombas de inyección, lo que nos permite simular condiciones reales de funcionamiento. </p>
-                        
-                      
-                    </div>
-                </div>
-            </div>
-
-                      <div className={styles.laboratorioInyeccion}>
-                <div className={styles.containerImage}>
-                    <Image
-                    src="/inyectores3.jpeg"
-                    alt= "Laboratorio de Inyeccion"
-                    width={325}
-                    height={325}
-                    ></Image>
-                    <div className={styles.textContainer}>
-                        
-                        <h2>Bancos de calibración</h2>
-                        
-                        <p>Tenemos bancos de calibración para bombas y inyectores, lo que nos permite ajustar y calibrar con precisión. </p>
+                        <p>Contamos con bancos de prueba para inyectores y bombas de inyección, que nos permiten simular condiciones reales de funcionamiento.
+Además, disponemos de bancos de calibración para bombas e inyectores, con los que podemos realizar ajustes y calibraciones de forma precisa.</p>
                         
                       
                     </div>
@@ -72,8 +54,8 @@ export default function EquiposyTecnologia () {
                     <Image
                     src="/inyectores4.jpeg"
                     alt= "Refacciones"
-                     width={325}
-                    height={405}
+                     width={350}
+                    height={490}
                     ></Image>
                     <div className={styles.textContainer}>
                      

@@ -1,12 +1,14 @@
 .refacciones {
   display: flex;
+  justify-content: space-around;
+  gap: 2rem;
+  height: 100vh;
+  padding-top: 5rem;
+  background-image: url('/refacciones3.jpeg'); 
+  background-size: cover; 
+  background-position: 100px 60%;
+  background-repeat: no-repeat; 
  
-  justify-content: space-around; 
-  gap: 2rem; 
-  width: 100%;
-  min-height: 80vh;
-  background-color: #F4F4F4;
-  padding: 4rem 2rem;
 }
 
 .textContainer {

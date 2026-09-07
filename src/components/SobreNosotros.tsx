@@ -7,115 +7,87 @@ export default function SobreNosotros () {
     
       const urlWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensajeWhatsApp)}`;
       
-    return (
+return (
         <section id="sobreNosotros" className={styles.sobreNosotros}>
             <h1>Sobre Nosotros</h1>
-            <div className={styles.sobrenosotros}>
-                <p> En Laboratorio Diesel Vega, somos una empresa líder en el sector de los sistemas de inyección Diesel, especializada en la venta, servicio y reparación de estos sistemas. Con más de 35 años de experiencia, brindamos soluciones de mantenimiento para unidades ligeras y pesadas, asegurando la eficiencia y el óptimo desempeño de cada motor. Nuestra misión es ofrecer servicios personalizados e integrales con la más alta calidad, manteniéndonos siempre a la vanguardia con tecnología avanzada y un equipo altamente capacitado. </p>
+        
+            <div className={styles.gridContenido}>
+
+                {/* --- Celda 1 (Fila 1, Col 1): Trayectoria --- */}
+                <div className={styles.sobrenosotros}>
+                    <div className={styles.iconoYTexto}>
+                        <Image 
+                            src="/engranaje.png"
+                            alt="Sobre Nosotros Icono"
+                            width={40}
+                            height={40}
+                            className={styles.iconoEstilo}
+                        />
+                        {/* --- TÍTULO AÑADIDO --- */}
+                        <h2 className={styles.gridTitulo}>Nuestra Trayectoria</h2>
+                        {/* --- TEXTO MODIFICADO (Acortado) --- */}
+                        <p> Somos una empresa líder en sistemas de inyección Diesel. Con más de 35 años de experiencia, nos especializamos en la venta, servicio y reparación de estos sistemas. </p>
+                    </div>
+                </div>
+
+                {/* --- Celda 2 (Fila 1, Col 2): Personal --- */}
+                <div className={styles.beneficiosColumna}>
+                    <div className={styles.iconoYTexto}>
+                        <Image 
+                            src="/experiencia.png"
+                            alt="Experiencia Icono"
+                            width={30}
+                            height={30}
+                            className={styles.iconoEstilo}
+                        />
+                        {/* --- TÍTULO AÑADIDO --- */}
+                        <h2 className={styles.gridTitulo}>Personal Calificado</h2>
+                        {/* --- TEXTO MODIFICADO (Combinado) --- */}
+                        <p className={styles.beneficioItem}>
+                            Contamos con personal altamente capacitado y en constante actualización. Nuestra experiencia es comprobada en reparación y mantenimiento de motores.
+                        </p>
+                    </div>
+                </div>
                 
-            </div>
+                {/* --- Celda 3 (Fila 2, Col 1): Tecnología --- */}
+                <div className={styles.beneficiosColumna}>
+                    <div className={styles.iconoYTexto}>
+                        <Image 
+                            src="/tecnologia.png"
+                            alt="Tecnología Icono"
+                            width={30}
+                            height={30}
+                            className={styles.iconoEstilo}
+                        />
+                        {/* --- TÍTULO AÑADIDO --- */}
+                        <h2 className={styles.gridTitulo}>Tecnología y Calidad</h2>
+                        {/* --- TEXTO MODIFICADO (Combinado) --- */}
+                        <p className={styles.beneficioItem}>
+                            Usamos equipos de última tecnología para diagnósticos precisos. Brindamos soluciones para unidades ligeras y pesadas, asegurando siempre la más alta calidad.
+                        </p>
+                    </div>
+                </div>
 
-            <div className={styles.containerYBeneficios}>
+                {/* --- Celda 4 (Fila 2, Col 2): Servicio --- */}
+                <div className={styles.beneficiosColumna}>
+                    <div className={styles.iconoYTexto}>
+                        <Image 
+                            src="/rapidez.png"
+                            alt="Rapidez Icono"
+                            width={30}
+                            height={30}
+                            className={styles.iconoEstilo}
+                        />
+                        {/* --- TÍTULO AÑADIDO --- */}
+                        <h2 className={styles.gridTitulo}>Servicio Integral</h2>
+                        {/* --- TEXTO MODIFICADO (Combinado) --- */}
+                        <p className={styles.beneficioItem}>
+                            Nuestra misión es ofrecer un servicio eficiente y rápido. Damos asesoría especializada, brindando soluciones personalizadas a cada cliente.
+                        </p>
+                    </div>
+                </div>
 
-            <div className={styles.containerImage}>
-                <Image 
-                src="/sobreNosotros1.jpeg"
-                alt="Sobre Nosotros 1"
-                width={200}
-                height={200}
-
-                priority
-                className={styles.imageStyle1}
-                ></Image>
-                  <Image 
-                src="/sobreNosotros3.jpeg"
-                alt="Sobre Nosotros 3"
-                 width={210}
-                height={210}
-                priority
-                className={styles.imageStyle2}
-                ></Image>
-
-                  <Image 
-                src="/sobreNosotros4.png"
-                alt="sobre Nosotros 4"
-                 width={200}
-                height={250}
-                priority
-                className={styles.imageStyle3}
-                ></Image>
-
-            </div>
-          <div className={styles.beneficiosContainer}>
-            <ul className={styles.listabeneficios}>
-                <li className= {styles.beneficiosItem}>
-                  <Image 
-            src="/tick-circle.png"
-            alt="Checkmark"
-            width={24}
-            height={24} 
-        />
-                   Experiencia comprobada en reparación y mantenimiento de sistemas Diesel.
-                </li>
-                 <li className= {styles.beneficiosItem}>
-                            <Image 
-            src="/tick-circle.png"
-            alt="Checkmark"
-            width={24}
-            height={24} 
-        />
-                  Personal altamente capacitado, en constante actualización.
-                </li>
-                <li className= {styles.beneficiosItem}>
-                          <Image 
-            src="/tick-circle.png"
-            alt="Checkmark"
-            width={24}
-            height={24} 
-        />
-                  Equipos de última tecnología para diagnósticos y reparaciones precisas.
-                </li>
-                      
-                 <li className= {styles.beneficiosItem}>
-                          <Image 
-            src="/tick-circle.png"
-            alt="Checkmark"
-            width={24}
-            height={24} 
-        />
-                Calidad garantizada, asegurando resultados confiables.
-                </li>
-                <li className= {styles.beneficiosItem}>
-                          <Image 
-            src="/tick-circle.png"
-            alt="Checkmark"
-            width={24}
-            height={24} 
-        />
-               Rapidez y eficiencia, optimizando los tiempos de entrega.
-                </li>
-                 <li className= {styles.beneficiosItem}>
-                          <Image 
-            src="/tick-circle.png"
-            alt="Checkmark"
-            width={24}
-            height={24} 
-        />
-                Asesoría especializada, brindando soluciones personalizadas a nuestros clientes.
-                </li>
-
-            </ul>  
-            <a
-                href={urlWhatsApp}
-                className={styles.whatsappButton}
-                target="_blank"
-                rel="noopener noreferrer"
-
-                >
-                    Contáctanos
-                </a>
-            </div>
-        </div>
+            </div> {/* Fin de styles.gridContenido */}
            
         </section>
     )

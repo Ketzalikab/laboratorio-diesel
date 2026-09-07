@@ -4,6 +4,7 @@
   align-items: center; 
   padding: 4rem 2rem;
   width: 100%;
+  background-color: white;
 }
 
 .contactoyUbicacion h1 {
@@ -11,6 +12,7 @@
   margin-bottom: 3rem;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
   font-family: 'Oswald-Medium';
+  text-align: center;
 }
 
 

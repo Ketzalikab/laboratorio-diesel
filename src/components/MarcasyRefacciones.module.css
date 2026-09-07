@@ -14,19 +14,34 @@
   font-family: 'Oswald-Medium';
 }
 
+@keyframes scrollMarcas {
+  from {
+    transform: translateX(0); 
+  }
+  to {
+    transform: translateX(-50%); 
+  }
+}
 
 .gridContainer {
   display: flex;
+  flex-wrap: nowrap; 
+  justify-content: flex-start; 
 
- flex-wrap: wrap;
-  justify-content: center;
-
-  gap: 1.5rem;
-  
   width: 100%;
-  max-width: 1200px; 
-  margin: 0 auto; 
-  
+  max-width: 1200px;
+  padding: 0 0; 
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+
+.scrollContent {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 200%; 
+  gap: 1.5rem;
+ 
+  animation: scrollMarcas 30s linear infinite; 
 }
 
 
@@ -39,8 +54,11 @@
   border-radius: 8px;
  
   aspect-ratio: 1 / 1;
-  flex-basis: calc(25% - 1.5rem);
-  min-width: 160px;
+  width: calc(100% / 8 - 1.5rem);
+  /* --- AJUSTE CLAVE: Define un ancho fijo para que el scroll funcione --- */
+  flex-shrink: 0; /* Evita que los ítems se encojan */
+  flex-basis: 200px; /* Define un ancho fijo o mínimo para cada ítem */
+  min-width: 160px; /* Mantenemos el mínimo, pero el flex-basis es ahora el driver */
 }
 
 
@@ -67,5 +85,6 @@
   margin-bottom: 3rem;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
   font-family: 'Oswald-Medium';
+  text-align: center;
 }
 }

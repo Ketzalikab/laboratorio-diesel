@@ -3,85 +3,65 @@ import styles from "./ServiciosEspecializados.module.css"
 
 
 
-export default function ServiciosEspecializados () {
+export default function ProcesoDeServicio () {
     return(
-        <section>
-              <div className={styles.containerYBeneficios}>
-                <div className={styles.containerTex}>
-                <p><strong>¿Qué servicios especializados ofrece el taller?</strong></p>
-             </div>
+        <section id="proceso" className={styles.proceso}>
+            {/* --- TÍTULO Y PÁRRAFO NUEVOS --- */}
+            <h1>Nuestro Proceso de Servicio</h1>
+            <p className={styles.intro}> 
+              Transparencia y eficiencia en cada etapa. Así es como trabajamos 
+              para garantizar tu satisfacción y la calidad de nuestro servicio.
+            </p>
              
-         <div className={styles.beneficiosContainer}>
-            <ul className={styles.listabeneficios}>
+            {/* --- NUEVO GRID 3x2 --- */}
+            <div className={styles.procesoGrid}>
 
-                   
-                <li className= {styles.beneficiosItem}>
-                   
-                  <Image 
-            src="/tick-circle.png"
-            alt="Checkmark"
-            width={24}
-            height={24} 
-        />
-                   <strong>Recepción del trabajo: Recibimos el equipo o vehículo que requiere reparación o mantenimiento.</strong>
-                  
-                </li>
-                 <li className= {styles.beneficiosItem}>
-                            <Image 
-            src="/tick-circle.png"
-            alt="Checkmark"
-            width={24}
-            height={24} 
-        />
-                   <strong>Diagnóstico: Realizamos un diagnóstico detallado para identificar el problema y determinar la solución más adecuada.</strong>
-                </li>
-                <li className= {styles.beneficiosItem}>
-                          <Image 
-            src="/tick-circle.png"
-            alt="Checkmark"
-            width={24}
-            height={24} 
-        />
-                  <strong> Autorización del cliente: Obtenemos la autorización del cliente antes de realizar cualquier reparación o mantenimiento. </strong>
-                </li>
-                      
-                 <li className= {styles.beneficiosItem}>
-                          <Image 
-            src="/tick-circle.png"
-            alt="Checkmark"
-            width={24}
-            height={24} 
-        />
-                  <strong>  Reparación: Nuestros técnicos especializados realizan la reparación o mantenimiento necesario. </strong>
-                </li>
-                <li className= {styles.beneficiosItem}>
-                          <Image 
-            src="/tick-circle.png"
-            alt="Checkmark"
-            width={24}
-            height={24} 
-        />
-                  <strong> Entrega: Entregamos el equipo o vehículo reparado y listo para su uso </strong> 
-                </li>
-                 <li className= {styles.beneficiosItem}>
-                          <Image 
-            src="/tick-circle.png"
-            alt="Checkmark"
-            width={24}
-            height={24} 
-        />
-                  <strong>  Garantía: Ofrecemos una garantía para asegurar la satisfacción del cliente y proteger su inversión.</strong>
-                </li>
+                {/* --- Paso 1 --- */}
+                <div className={styles.procesoCard}>
+                  <span className={styles.procesoNumero}>01</span>
+                  <h3 className={styles.procesoTitulo}>Recepción</h3>
+                  <p>Recibimos tu equipo o vehículo y escuchamos atentamente tus necesidades para entender el problema inicial.</p>
+                </div>
 
-            </ul>  
-            
-            </div>
-       </div>
-           
+                {/* --- Paso 2 --- */}
+                <div className={styles.procesoCard}>
+                  <span className={styles.procesoNumero}>02</span>
+                  <h3 className={styles.procesoTitulo}>Diagnóstico</h3>
+                  <p>Realizamos un diagnóstico detallado con tecnología de punta para identificar la falla y determinar la solución precisa.</p>
+                </div>
+
+                {/* --- Paso 3 --- */}
+                <div className={styles.procesoCard}>
+                  <span className={styles.procesoNumero}>03</span>
+                  <h3 className={styles.procesoTitulo}>Autorización</h3>
+                  <p>Te presentamos el diagnóstico y el presupuesto detallado. No realizamos ningún trabajo sin tu autorización explícita.</p>
+                </div>
+
+                {/* --- Paso 4 --- */}
+                <div className={styles.procesoCard}>
+                  <span className={styles.procesoNumero}>04</span>
+                  <h3 className={styles.procesoTitulo}>Reparación</h3>
+                  <p>Nuestros técnicos especializados realizan la reparación o mantenimiento necesario con refacciones de alta calidad.</p>
+                </div>
+
+                {/* --- Paso 5 --- */}
+                <div className={styles.procesoCard}>
+                  <span className={styles.procesoNumero}>05</span>
+                  <h3 className={styles.procesoTitulo}>Entrega</h3>
+                  <p>Verificamos la calidad del trabajo y te entregamos tu equipo o vehículo reparado, limpio y listo para su uso.</p>
+                </div>
+
+                {/* --- Paso 6 --- */}
+                <div className={styles.procesoCard}>
+                  <span className={styles.procesoNumero}>06</span>
+                  <h3 className={styles.procesoTitulo}>Garantía</h3>
+                  <p>Ofrecemos una garantía sólida sobre el trabajo realizado para asegurar tu satisfacción y proteger tu inversión.</p>
+                </div>
+
+            </div> {/* Fin de .procesoGrid */}
         </section>
     )
 }
-
  
   
   

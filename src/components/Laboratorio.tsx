@@ -28,19 +28,7 @@ export default function Laboratorio () {
                 </a>
                 </div>
 
- <div className={styles.containerImage}>
-            <Image
-            src="/Laboratorio.jpeg"
-            alt="Imagen de Empresa"
-            fill
-            objectFit="contain" 
-          sizes="(max-width: 768px) 100vw, 50vw"
-            priority
-           
-            className={styles.labImage}
-            />
-            
-        </div>
+ 
         </section>
        
     )

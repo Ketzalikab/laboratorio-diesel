@@ -2,158 +2,140 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 4rem 2rem;
+  padding: 0rem 1rem;
   width: 100%;
  background-color: #F4F4F4;
-  
- 
 }
 
-.servicios {
-
-  margin-bottom: 20px;
-  color: black;
-}
 .servicios h1 {
   font-size: 2.5rem;
   margin-bottom: 3rem;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
   font-family: 'Oswald-Medium';
-
 }
-
 
 .serviciosContainer {
   display: flex;
   justify-content: space-around; 
-  gap: 1rem; 
+  gap: 2rem; /* Aumenté el 'gap' un poco */
   width: 100%;
   margin-bottom: 3rem; 
 }
-
 
 .tallerMecanico,
 .laboratorioInyeccion,
 .refacciones {
   flex: 1; 
-  max-width: 500px; 
-}
-
-.cardLink h2 {
-
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-    font-family: 'Oswald-Medium';
-     font-size: 2.5rem;
-}
-
-.containerImage {
-  display: flex;
-  flex-direction: column; 
-  align-items: center; 
-  padding: 2rem;
-  border-radius: 10px;
-
-  background-color:  #F4F4F4;
-  height: 100%; 
  
 }
 
+.cardLink h2 {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  font-family: 'Oswald-Medium';
+  font-size: 2.5rem;
+
+}
+
+/* MODIFICADO: Hacemos que la imagen respete la proporción (height: auto)
+   y sea un bloque para eliminar espacios extra. */
+.servicioImagen {
+  width: 100%;
+  height: auto; /* <-- MODIFICADO (antes 100%) */
+  border-radius: 10px; 
+  display: block; /* <-- AÑADIDO */
+}
+
+/* MODIFICADO: Este es el cambio principal.
+   Lo convertimos en el "ancla" para la superposición. */
+.containerImage {
+  position: relative; /* <-- AÑADIDO: El padre para el overlay */
+  border-radius: 10px; /* Mantenemos esto */
+  overflow: hidden; /* <-- AÑADIDO: Asegura que todo (incluido el overlay) respete los bordes */
+  
+
+}
 
 
 .textContainer {
+  position: absolute;
+  bottom: 0;         
+  left: 0;            
+  width: 100%;        
+
+ 
+  background: linear-gradient(
+    to top, 
+    rgba(0, 0, 0, 0.85) 10%, 
+    rgba(0, 0, 0, 0) 100%  
+  );
+  
+
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
+  align-items: center; 
+  text-align: center;   
   font-family: 'Oswald-Light';
-   margin-top: 2rem;
-width: 72%;
+  margin-top: 0; 
+ padding: 3rem 1rem 2rem 1rem;
 }
 
 .textContainer p {
-  text-align:left;
+  text-align: center;
   font-size: 1.3rem;
 }
-
-
 
 
 .textContainer h2 {
-  font-size: 2rem;
-  margin-top: 1rem;
- margin-bottom: 1rem;
-
-  color: black
+  font-size: 2.5rem;
+  margin-top: 0rem;
+  margin-bottom: 0rem;
+  color: white; 
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
 }
 
-/* 6. Estilos para las listas */
-.listaServiciosTaller,
-.listaServiciosInyeccion,
-.listaServiciosRefacciones {
-  list-style: none;
-  padding: 0;
-  text-align: left;
-  margin-top: 1rem;
-}
 
-.serviciosItem {
-  margin-bottom: 0.5rem;
-  display: flex;
-  gap: 0.5rem;
-  color:black;
-  margin-bottom: 1rem;
-  font-family: 'Oswald-Light';
- font-size: 1.3rem;
-}
-
-/* Opcional: Añadir un tick a las listas */
-.serviciosItem::before {
-  content: '✓';
-  color: black;
-}
-
-/* Estilo para el botón "Leer más" */
 .leerMas {
-  margin-top: auto; /* Empuja el botón "Leer más" al final de la tarjeta */
-  padding-top: 1rem;
+  margin-top: auto; 
+  padding: 10px 30px;
   font-weight: bold;
-  color: black;
+  color: white; 
+  background-color: black; 
+  border-radius: 20px; 
   text-decoration: none;
   font-size: 1.3rem;
-  font-weight: bold;
-  margin-top: auto;
-    font-family: 'Oswald-Light';
-}
-.cardLink:hover {
-  transform: scale(1.02);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  font-family: 'Oswald-Medium';
+  margin-top: 1.5rem; 
+  display: inline-block; 
+  transition: background-color 0.2s ease;
 }
 
-/* Estilo para el botón de WhatsApp */
-.whatsappButton {
-  background-color: black; 
-  color: white;
-  padding: 10px 40px;
-  border-radius: 20px;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 1.5rem;
-   font-family: 'Oswald-Medium';
-}
-.whatsappButton:hover {
-  background-color: gray; 
+.leerMas:hover {
+  background-color: #333;
 }
 
 
-/* --- Responsive para Móvil --- */
+
+
 @media (max-width: 1204px) {
-  .serviciosContainer {
-    flex-direction: column; /* Apila las columnas verticalmente */
-    align-items: center; /* Centra las tarjetas */
+ .serviciosContainer {
+    flex-direction: column; 
+    align-items: center; 
+    gap: 2.5rem; 
   }
+
+  .tallerMecanico,
+  .laboratorioInyeccion,
+  .refacciones {
+    width: 100%;
+    max-width: 550px; 
+  }
+
+
   .textContainer{
-    width: 85%;
+  
+    width: 100%; 
+    
+   
   }
 }

@@ -1,141 +1,187 @@
+@keyframes scrollRefacciones {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%); 
+  }
+}
+
 .containerYBeneficios {
-  display: flex;
-  align-items: center; 
-  width: 100%;
-  gap: 4rem;
-  padding: 6rem
-   2rem;
+ display: flex;
+  flex-direction: column; 
+  align-items: center;
+  padding: 5rem 0;
   background-color: white;
 }
 
 .containerTex {
-  flex: 1;
-  display: flex;
-font-size: 2.5rem;
-  gap: 15px;
-  justify-content: start; 
-  padding-top: 0rem;
-  padding-left: 15rem;
-  
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
-   font-family: 'Oswald-Medium';
-
-
-
+  margin-bottom: 2rem;
+}
+.containerTex p strong {
+  font-size: 2rem;
+  font-family: 'Oswald-Medium';
+  color: #000000;
 }
 
-.beneficiosContainer {
-  flex: 1; 
-  display: flex;
-  flex-direction: column; 
-  justify-content: center;
+.marquesinaWrapper {
+  width: 100%;
+  overflow: hidden;
+  margin: 2rem 0; 
 }
 
 
 .listabeneficios {
-  
-  list-style-type: none;
+  display: flex;
+  flex-wrap: nowrap; 
+  width: 200%; 
   padding: 0;
-  margin: 0; 
-  
+  margin: 0;
+  list-style: none;
+
+
+  animation: scrollRefacciones 60s linear infinite; 
 }
+
+
+ .listabeneficios:hover { animation-play-state: paused; } 
+
+
 
 .beneficiosItem {
 
-  display: flex;         
-  font-size: 1.3rem; 
-  line-height: 1.5;
-  margin-bottom: 1.8rem;
-  color: black;
-
-
-    align-items: center;
-    text-align: center;
-    gap: 0.5rem;
-}
-
-
-.textoBeneficio {
   display: flex;
-  flex-direction: column;
-
-
+  align-items: center;
+  flex-shrink: 0; 
+  flex-basis: auto; 
+  
+ justify-content: center;
+  background-color: transparent; 
+  border-radius: 8px;
+  padding: 15px 25px;
+margin-right: 1.5rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+  min-width: 180px;
+  font-size: 1.2rem;
+  color: #333333;
+  flex-basis: auto;
 }
 
 .beneficiosItem strong {
-  color: black;
-  margin-bottom: 0.25rem; 
-   font-family: 'Oswald-Light';
+  margin-left: 10px;
+  font-family: 'Oswald-Medium';
+  white-space: nowrap; 
 }
 
-.beneficiosItem p {
-  margin: 0; 
-  color: black; 
-  font-size: 1.1rem;
-  font-family: 'Oswald-Light';
+
+.beneficiosItem > :global(img) {
+  filter: invert(34%) sepia(85%) saturate(1915%) hue-rotate(24deg) brightness(90%) contrast(100%); 
 }
 
-.listaIntro {
-  font-size: 1.3rem;
-  line-height: 1.5;
-  color: black;
-  margin-bottom: 1.5rem; 
-   font-family: 'Oswald-Light';
 
-}
-.listaOutro {
-  font-size: 1.3rem;
-  line-height: 1.5;
-  color: black;
-  margin-top: 1.5rem; 
-    font-family: 'Oswald-Light';
-}
-
-@media (max-width: 1300px) {
-
-  /* 1. Apila las columnas principales */
-  .containerYBeneficios {
-    flex-direction: column;
-    padding: 2rem 1rem; /* Reduce el padding */
-    gap: 2rem;
-  }
-
-  /* 2. Arregla la columna de texto (¡la más importante!) */
-  .containerTex {
-    /* ¡Resetea el padding que rompe el layout! */
-    padding-left: 0; 
-    
-    font-size: 2rem; /* Reduce el tamaño de fuente */
+.itemContent {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
     text-align: center;
-    justify-content: center; /* Centra el texto */
-  }
+}
 
-  /* 3. Asegura que el contenedor de beneficios ocupe el ancho */
-  .beneficiosContainer {
-    width: 100%;
-  }
+.imagenCircular {
 
-  /* 4. Ajusta la lista */
-  .listabeneficios {
-    padding: 0 1rem; /* Evita que el texto toque los bordes */
-  }
+    width: 80px; 
+    height: 80px;
+    border-radius: 50%; 
+    border: 3px solid #FAAB07; 
+    background-color: white;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; 
+    margin-bottom: 10px;
+}
 
-  /* 5. Ajusta los ítems de la lista */
-  .beneficiosItem {
-    font-size: 1.5rem; /* Reduce la fuente */
-    line-height: 1.4;
-     flex-direction: column; 
-  }
+.imagenCircular > :global(img) {
 
-  .beneficiosItem p {
-    font-size: 1rem;
-  }
+    object-fit: contain; 
+    width: 90% !important; 
+    height: 90% !important; 
+}
 
-.listaIntro,
-  .listaOutro {
-    font-size: 1.5rem;
-    line-height: 1.4;
-    text-align: center; /* Opcional: céntralos en móvil */
-  }
+.nombreItem {
+    font-size: 1.2rem;
+    font-family: 'Oswald-Medium';
+    color: #000000;
+    white-space: nowrap; 
+}
+
+
+.listaIntro, .listaOutro {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.listaOutro {
+    margin-top: 1.5rem;
+    color: #666;
+}
+@media (max-width: 600px) {
+    
+
+    .containerYBeneficios {
+ 
+        padding: 3rem 1rem; 
+    }
+ 
+    .containerTex {
+         text-align: center;
+    }
+
+    .containerTex p strong {
+        font-size: 1.5rem; 
+        text-align: center;
+    }
+
+    .beneficiosContainer {
+        width: 100%;
+        padding: 0 1rem; 
+    }
+    
+    .listaIntro strong,
+    .listaOutro {
+        font-size: 1rem; 
+    }
+
+    
+    .beneficiosItem {
+    
+        padding: 10px 15px;
+        
+      
+        min-width: 150px; 
+        margin-right: 1rem; 
+        
+        font-size: 1rem; 
+    }
+  .listabeneficios li:last-child {
+        margin-right: 0 !important; 
+    }
+
+    .beneficiosItem strong {
+        font-size: 1.1rem;
+    }
+    
+
+    .beneficiosItem > :global(img) {
+        width: 20px !important;
+        height: 20px !important;
+    }
+
+
+    .listabeneficios {
+    
+        animation: scrollRefacciones 30s linear infinite; 
+    }
 
 }

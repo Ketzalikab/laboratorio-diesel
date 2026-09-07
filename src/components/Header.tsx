@@ -46,7 +46,7 @@ export default function Header() {
                 <Link href="/#sobreNosotros" onClick={handleLinkClick}>Sobre Nosotros</Link>
                 <Link href="/#servicios"onClick={handleLinkClick}>Servicios</Link>
                 <Link href="/#porqueElegirnos"onClick={handleLinkClick}>¿Por qué elegirnos?</Link>
-               <Link href="/#marcasyRefacciones"onClick={handleLinkClick}>Marcas y Refacciones</Link>
+               <Link href="/#marcasyrefacciones"onClick={handleLinkClick}>Marcas y Refacciones</Link>
                 <Link href="/#contactoyUbicacion"onClick={handleLinkClick}>Contacto y Ubicación</Link>
             
                 <a

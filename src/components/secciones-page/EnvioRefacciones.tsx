@@ -13,7 +13,7 @@ export default function EnvioRefacciones() {
       <div className={styles.itemsRow}>
         <div className={styles.seccionItem}>
           <Image 
-            src="/tick-circle.png" 
+            src="/envios.png" 
             alt="Checkmark"
             width={32}
             height={32}
@@ -23,7 +23,7 @@ export default function EnvioRefacciones() {
 
         <div className={styles.seccionItem}>
            <Image 
-            src="/tick-circle.png" 
+            src="/expres.png" 
             alt="Checkmark"
             width={32}
             height={32}
@@ -34,7 +34,7 @@ y seguro</strong></p>
 
         <div className={styles.seccionItem}>
            <Image 
-            src="/tick-circle.png" 
+            src="/embalaje.png" 
             alt="Checkmark"
             width={32}
             height={32}
@@ -45,13 +45,13 @@ y eficiente</strong></p>
 
         <div className={styles.seccionItem}>
            <Image 
-            src="/tick-circle.png" 
+            src="/costo.png" 
             alt="Checkmark"
             width={32}
             height={32}
           />
           <p><strong>El costo del envío será 
-cubierto por el cliente.</strong></p>
+cubierto por el cliente</strong></p>
         </div>
         </div>
 

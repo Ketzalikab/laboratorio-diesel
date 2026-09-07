@@ -5,75 +5,89 @@
  export default function Inyectores() {
     return (
         <section>
-     <div className={styles.containerYBeneficios}>
+     <div className={styles.gridContenido}>
 
-            <div className={styles.containerImage}>
-                <Image 
-                src="/inyectores2.jpeg"
-                alt="Sobre Nosotros 1"
-                width={200}
-                height={200}
-
-                priority
-                className={styles.imageStyle1}
-                ></Image>
-                  <Image 
-                src="/inyectores1.jpeg"
-                alt="Sobre Nosotros 3"
-                 width={210}
-                height={210}
-                priority
-                className={styles.imageStyle2}
-                ></Image>
-
-                  <Image 
-                src="/inyectores3.jpeg"
-                alt="sobre Nosotros 4"
-                 width={200}
-                height={250}
-                priority
-                className={styles.imageStyle3}
-                ></Image>
-
-            </div>
-          <div className={styles.beneficiosContainer}>
-            <ul className={styles.listabeneficios}>
-                <li className= {styles.beneficiosItem}>
-          
-               <div className={styles.textoBeneficio}>
-                   <strong>Reparación y calibración de inyectores:</strong> 
-                       <p>Aseguramos que los inyectores estén funcionando de manera óptima.</p>
-                     </div>
-                </li>
-                 <li className= {styles.beneficiosItem}>
-                    <div className={styles.textoBeneficio}>
-                 <strong>Reparación y calibración de bombas:</strong>
-                 <p>Reparamos y calibramos bombas de inyección para asegurar un rendimiento eficiente.</p>
-                 </div>
-
-                </li>
-                <li className= {styles.beneficiosItem}>
-                    <div className={styles.textoBeneficio}>
-                        <strong>Reparación y calibración de actuadores:</strong>
-                        
-                        <p>Ajustamos y reparamos actuadores para garantizar un funcionamiento preciso.</p>
-              </div>
-                </li>
-                     
-                 <li className= {styles.beneficiosItem}>
-                           <div className={styles.textoBeneficio}>
-          <strong>Servicios mecánicos</strong> 
-          
-      <p>  Ofrecemos servicios de reparación y mantenimiento mecánico para vehículos y equipos Diesel </p>
+  {/* --- Celda 1 (Fila 1, Col 1): Trayectoria --- */}
+                <div className={styles.beneficiosColumna}>
+                    <div className={styles.iconoYTexto}>
+                        <Image 
+                            src="/engranaje.png"
+                            alt="Sobre Nosotros Icono"
+                            width={40}
+                            height={40}
+                            className={styles.iconoEstilo}
+                        />
+                        {/* --- TÍTULO AÑADIDO --- */}
+                        <h2 className={styles.gridTitulo}>Reparación y calibración de inyectores:</h2>
+                        {/* --- TEXTO MODIFICADO (Acortado) --- */}
+                        <p className={styles.beneficioItem}> Aseguramos que los inyectores estén funcionando de manera óptima.</p>
+                    </div>
                 </div>
-                </li>
-                
-                 
 
-            </ul>  
-            
-        </div>
-        </div>
-        </section>
+                {/* --- Celda 2 (Fila 1, Col 2): Personal --- */}
+                <div className={styles.beneficiosColumna}>
+                    <div className={styles.iconoYTexto}>
+                        <Image 
+                            src="/experiencia.png"
+                            alt="Experiencia Icono"
+                            width={30}
+                            height={30}
+                            className={styles.iconoEstilo}
+                        />
+                        {/* --- TÍTULO AÑADIDO --- */}
+                        <h2 className={styles.gridTitulo}>Reparación y calibración de bombas:</h2>
+                        {/* --- TEXTO MODIFICADO (Combinado) --- */}
+                        <p className={styles.beneficioItem}>
+                           Reparamos y calibramos bombas de inyección para asegurar un rendimiento eficiente.
+                        </p>
+                    </div>
+                </div>
+                
+                {/* --- Celda 3 (Fila 2, Col 1): Tecnología --- */}
+                <div className={styles.beneficiosColumna}>
+                    <div className={styles.iconoYTexto}>
+                        <Image 
+                            src="/tecnologia.png"
+                            alt="Tecnología Icono"
+                            width={30}
+                            height={30}
+                            className={styles.iconoEstilo}
+                        />
+                        {/* --- TÍTULO AÑADIDO --- */}
+                        <h2 className={styles.gridTitulo}>Reparación y calibración de actuadores:</h2>
+                        {/* --- TEXTO MODIFICADO (Combinado) --- */}
+                        <p className={styles.beneficioItem}>
+                          Ajustamos y reparamos actuadores para garantizar un funcionamiento preciso.
+                        </p>
+                    </div>
+                </div>
+
+                {/* --- Celda 4 (Fila 2, Col 2): Servicio --- */}
+                <div className={styles.beneficiosColumna}>
+                    <div className={styles.iconoYTexto}>
+                        <Image 
+                            src="/rapidez.png"
+                            alt="Rapidez Icono"
+                            width={30}
+                            height={30}
+                            className={styles.iconoEstilo}
+                        />
+                        {/* --- TÍTULO AÑADIDO --- */}
+                        <h2 className={styles.gridTitulo}>Servicios mecánicos</h2>
+                        {/* --- TEXTO MODIFICADO (Combinado) --- */}
+                        <p className={styles.beneficioItem}>
+                            Ofrecemos servicios de reparación y mantenimiento mecánico para vehículos y equipos Diesel
+                        </p>
+                    </div>
+                </div>
+
+            </div> 
+            </section>
     )
- }
+}
+
+
+
+
+
+          

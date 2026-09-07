@@ -137,4 +137,41 @@
 text-align: center;
  
 }
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: center;
+   background-color: white;
+   margin-top: 1rem;
+   width: 100%;
+
+}
+
+.textContainer p {
+  text-align:center;
+    font-family: 'Oswald-Light';
+}
+
+.textContainer h2 {
+  font-size: 2rem;
+  margin-top: 1rem;
+ margin-bottom: 1rem;
+  
+  color: black;
+  font-family: 'Oswald-Medium';
+}
+
+/* 6. Estilos para las listas */
+.listaServiciosTaller,
+.listaServiciosInyeccion,
+.listaServiciosRefacciones {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+  margin-top: 1rem;
+ 
+}
+
 }

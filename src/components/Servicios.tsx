@@ -9,140 +9,78 @@ export default function Servicios () {
   const mensajeWhatsApp = 'Hola, quiero agendar mi diagnóstico.';
 
   const urlWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensajeWhatsApp)}`;
-    return (
+   return (
         <section id="servicios" className={styles.servicios}>
          <h1> Servicios </h1>
             <div className={styles.serviciosContainer}>
-                <Link href="/servicios/taller-mecanico" className={styles.cardLink}>
-            <div className={styles.tallerMecanico}>
-                <div className={styles.containerImage}>
-                    <Image
-                    src="/TallerMecanico.jpeg"
-                    alt= "Taller Mecanico"
-                       width={325}
-                    height={325}
-                    />
-                    <div className={styles.textContainer}>
-                        
-                        <h2>Taller Mecánico</h2>
-                       
-                        <p>Ofrecemos servicios especializados para el mantenimiento y reparación de motores diésel:</p>
-                        
-                        <ul className={styles.listaServiciosTaller}>
-                            <li className={styles.serviciosItem}>
-                                Servicio Mecánico Especializado: Reparación y mantenimiento general de motores diésel.
-                            </li>
-                             <li className={styles.serviciosItem}>
-                                Monitoreo de Motor por Computadora: Diagnóstico avanzado mediante tecnología especializado
-                            </li>
-
-                            
-                        </ul>
-                       
-                        
-                            <p className={styles.leerMas}>Leer más</p>
-                            
-                    
-                    </div>
-                </div>
-            </div>
-</Link>
-   <Link href="/servicios/laboratorio-inyeccion" className={styles.cardLink}>
-              <div className={styles.laboratorioInyeccion}>
-                <div className={styles.containerImage}>
-                    <Image
-                    src="/LaboratorioInyeccion.jpeg"
-                    alt= "Laboratorio de Inyeccion"
-                    width={325}
-                    height={325}
-                    />
-                    <div className={styles.textContainer}>
-                       
-                        <h2>Laboratorio de inyección</h2>
-                     
-                        <p>Contamos con tecnología y personal capacitado para la reparación de sistemas de inyección: </p>
-                        
-                        <ul className={styles.listaServiciosInyeccion}>
-                            <li className={styles.serviciosItem}>
-                                Reparación de Sistemas de Inyección: Diagnóstico y solución de fallas en sistemas diésel.
-                            </li>
-                             <li className={styles.serviciosItem}>
-                                Reparación de Bombas de Inyección: Mantenimiento y ajuste de bombas mecánicas y electrónicas.
-                            </li>
-
-                            
-                        </ul>
-                       
-                   
-                       <p className={styles.leerMas}>Leer más</p>
-                          
-                    </div>
-                </div>
-            </div>
-            </Link>
-
-
-             <Link href="/servicios/refacciones" className={styles.cardLink}>
-              <div className={styles.refacciones}>
-                <div className={styles.containerImage}>
-                    <Image
-                    src="/Refacciones.jpeg"
-                    alt= "Refacciones"
-                     width={325}
-                    height={325}
-                   />
-
-                   
-                    <div className={styles.textContainer}>
                 
-                        <h2>Refacciones</h2>
-                       
-                        <p>En Laboratorio Diesel Vega, contamos con una amplia variedad de refacciones y repuestos para sistemas de inyección Diesel, incluyendo:</p>
-                       
-                        <ul className={styles.listaServiciosRefacciones}>
-                            <li className={styles.serviciosItem}>
-                               Inyectores
-                            </li>
-                             <li className={styles.serviciosItem}>
-                               Turbos
-                            </li>
-                            <li className={styles.serviciosItem}>
-                               Bombas
-                            </li>
-
-                             <li className={styles.serviciosItem}>
-                               Actuadores
-                            </li>
-                            <li className={styles.serviciosItem}>
-                               Sensores
-                            </li>
-
-                        </ul>
-                       
-
-                            <p className={styles.leerMas}>Leer más</p>
-                        
-                    
+                <Link href="/servicios/taller-mecanico" className={styles.cardLink}>
+                    <div className={styles.tallerMecanico}>
+                        <div className={styles.containerImage}>
+                            <Image
+                                src="/sobreNosotros1_cleanup.webp"
+                                alt="Taller Mecanico"
+                                 width={550}  
+                                height={550}
+                                priority
+                                className={styles.servicioImagen} // AÑADIDO
+                                
+                            />
+                            <div className={styles.textContainer}>
+                                <h2>Taller Mecánico</h2>
+                                {/* <p>Ofrecemos servicios...</p> */}
+                                {/* <ul className={styles.listaServiciosTaller}>...</ul> */}
+                                <p className={styles.leerMas}>Leer más</p>
+                            </div>
+                        </div>
                     </div>
-                </div>
+                </Link>
+
+                <Link href="/servicios/laboratorio-inyeccion" className={styles.cardLink}>
+                    <div className={styles.laboratorioInyeccion}>
+                        <div className={styles.containerImage}>
+                            <Image
+                                src="/LaboratorioInyeccion_cleanup.webp"
+                                alt="Laboratorio de Inyeccion"
+                               width={550}  
+                                height={550}
+                                priority
+                                className={styles.servicioImagen} // AÑADIDO
+                            />
+                            <div className={styles.textContainer}>
+                                <h2>Laboratorio de inyección</h2>
+                                {/* <p>Contamos con tecnología...</p> */}
+                                {/* <ul className={styles.listaServiciosInyeccion}>...</ul> */}
+                                <p className={styles.leerMas}>Leer más</p>
+                            </div>
+                        </div>
+                    </div>
+                </Link>
+
+                <Link href="/servicios/refacciones" className={styles.cardLink}>
+                    <div className={styles.refacciones}>
+                        <div className={styles.containerImage}>
+                            <Image
+                                src="/bombaDiesel_cleanup.jpeg"
+                                alt="Refacciones"
+                                   width={550}  
+                                height={550}
+                                priority
+                                className={styles.servicioImagen} // AÑADIDO
+                            />
+                            <div className={styles.textContainer}>
+                                <h2>Refacciones</h2>
+                                {/* <p>En Laboratorio Diesel Vega...</p> */}
+                                {/* <ul className={styles.listaServiciosRefacciones}>...</ul> */}
+                                <p className={styles.leerMas}>Leer más</p>
+                            </div>
+                        </div>
+                    </div>
+                </Link>
+
             </div>
-
-         
-          
-              </Link>
-               </div>
             
-               <a
-                href={urlWhatsApp}
-                className={styles.whatsappButton}
-                target="_blank"
-                rel="noopener noreferrer"
-
-                >
-                    Agenda tu diagnóstico
-                </a>
-               
-
+          
              </section>
         
     );

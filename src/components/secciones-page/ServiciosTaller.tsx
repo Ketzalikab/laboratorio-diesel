@@ -46,6 +46,12 @@ export default function ServiciosTaller () {
              <p>  <strong>  John Deere Perkins: </strong> Fabricante de equipos agrícolas y de construcción.</p>
                     </div>
                 </li>
+
+                   <li className= {styles.beneficiosItem}>
+                         <div className={styles.textoBeneficio}>
+             <p>  <strong>  Stanadyne: </strong> Fabricante de bombas e inyectores de combustible para motores diésel y de gasolina.</p>
+                    </div>
+                </li>
             </ul>  
             
         </div>

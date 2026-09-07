@@ -1,4 +1,4 @@
-.sobreNosotros{
+/*.sobreNosotros{
   display: flex;
   flex-direction: column;
   justify-content: space-around;
@@ -210,5 +210,88 @@ font-weight: 450;
     line-height: 1.6;
     text-align: center;
    
+  }
+}*/
+
+
+
+.sobreNosotros {
+  background-color: #F4F4F4;; /* Fondo sutil para enmarcar */
+  padding: 40px 0;
+  margin-top: 5rem;
+  margin-bottom: 1rem;
+}
+
+/* --- 2. Título: Color de acento Dorado --- */
+.sobreNosotros h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  margin-top: 0;
+  font-family: 'Oswald-Medium';
+  font-size: 2.5rem;
+  color: black; /* COLOR DORADO */
+  /* Sombras sutiles con negro para el título dorado */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1); 
+}
+
+/* --- 3. Ajuste de la Cuadrícula --- */
+.gridContenido {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+  gap: 40px; /* Separación entre celdas */
+  padding: 0 50px;
+  margin-bottom: 3rem;
+    font-family: 'Oswald-Light';
+}
+/* --- 4. Estilo de Contenido/Tarjetas (Blanco y Negro) --- */
+.sobrenosotros,
+.beneficiosColumna {
+  /* Estilo de Tarjeta Blanco (Aplicado a las 4 celdas) */
+  background-color: #FFFFFF; 
+  border-radius: 15px;     
+  padding: 35px;           
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08); 
+  
+  /* Flex para centrar el contenido verticalmente */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center; /* Centra horizontalmente el contenido del texto */
+  
+  height: auto; 
+  color: #333333; 
+  font-size: 1.3rem;
+  line-height: 1.6;
+}
+.gridTitulo {
+  font-size: 1.8rem;
+  font-family: 'Oswald-Medium';
+  margin-bottom: 15px;
+  margin-top: 5px;
+  text-align: center;
+  color: #000000; /* COLOR NEGRO */
+}
+
+/* --- 5. Iconos: El punto clave de acento --- */
+.iconoEstilo {
+  /* Para usar este color en un SVG/PNG negro, necesitas un filtro */
+  /* Este filtro transforma el negro al color #FAAB07 */
+  filter: invert(34%) sepia(85%) saturate(1915%) hue-rotate(24deg) brightness(90%) contrast(100%);
+}
+
+/* --- 6. Beneficios: Más espacio --- */
+.iconoYTexto {
+  gap: 15px; 
+  margin-bottom: 15px;
+}
+.beneficioItem {
+  margin: 10px 0;
+  font-size: 1.3rem;
+  font-family: 'Oswald-Light';
+}
+/* Responsivo */
+@media (max-width: 768px) {
+  .gridContenido {
+    grid-template-columns: 1fr;
   }
 }

@@ -1,113 +1,91 @@
+/* --- Contenedor principal de la sección --- */
 .containerYBeneficios {
   display: flex;
-  align-items: center; 
-  width: 100%;
-  gap: 4rem;
-  padding: 6rem
-   2rem;
-  background-color: #F4F4F4;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 2rem;
+  background-color: #F8F8F8; /* Fondo sutil */
 }
 
-.containerTex {
-  flex: 1;
-  display: flex;
-font-size: 1.5rem;
-  gap: 15px;
-  justify-content: start; 
-  padding-top: 0rem;
-  padding-left: 15rem;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
-   font-family: 'Oswald-Medium';
-
+/* --- Título Principal --- */
+.containerTex h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-family: 'Oswald-Medium';
+  color: #000000; /* Negro para el título */
+  margin-bottom: 3rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
 }
 
-
+/* --- Contenedor de la Cuadrícula --- */
 .beneficiosContainer {
-  flex: 1; 
-  display: flex;
-  flex-direction: column; 
-  justify-content: center;
+  width: 100%;
+  max-width: 1000px; /* Limita el ancho en escritorio */
 }
-
 
 .listabeneficios {
-  
-  list-style-type: none;
+  /* La lista se convierte en nuestro Grid */
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas en escritorio */
+  gap: 30px; /* Espacio entre las "tarjetas" */
+  list-style: none;
   padding: 0;
-  margin: 0; 
+  margin: 0;
 }
 
 .beneficiosItem {
-
-  display: flex;         
-  align-items: center;  
-  gap: 1rem;
-
-  font-size: 1.5rem; 
-  line-height: 1.5;
-  margin-bottom: 1.8rem;
-  color: black;
- 
-
+  /* Estilo de la "Tarjeta" */
+  background-color: #FFFFFF;
+  border: 2px solid transparent; /* Inicialmente transparente */
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  height: 100%;
 }
 
+.beneficiosItem:hover {
+  /* Resalta la tarjeta al pasar el ratón */
+  border-color: #FAAB07; /* Borde Dorado al hacer hover */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transform: translateY(-3px);
+}
 
 .textoBeneficio {
   display: flex;
   flex-direction: column;
-  font-family: 'Oswald-Medium';
 }
 
-.beneficiosItem strong {
-  color: black;
-  margin-bottom: 0.25rem; 
-   font-family: 'Oswald-Medium';
-}
-
-.beneficiosItem p {
-  margin: 0; 
-  color: black;
-  font-size: 1.5rem;
+.textoBeneficio p {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.4;
   font-family: 'Oswald-Light';
+  color: #555555;
 }
-@media (max-width: 1300px) {
 
-  .containerYBeneficios {
-    flex-direction: column;
-    padding: 2rem 1rem; 
-    gap: 2rem;
-  }
+/* --- Título de la Marca (La Negrita) --- */
+.textoBeneficio strong {
+  font-size: 1.3rem;
+  font-family: 'Oswald-Medium';
+  color: #000000; /* Negro para la marca */
+  margin-bottom: 8px; /* Espacio entre la marca y la descripción */
+}
 
-  
-  .containerTex {
-
-    padding-left: 0; 
-    
-    font-size: 1.5rem; 
-    text-align: center;
-    justify-content: center; 
-  }
-
-
-  .beneficiosContainer {
-    width: 100%;
-  }
-
+@media (max-width: 900px) {
   .listabeneficios {
-    padding: 0 1rem; 
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas en tablets */
+    gap: 20px;
   }
+}
 
-
-  .beneficiosItem {
-    font-size: 1.5rem; 
-    line-height: 1.4;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 0.5rem;
+@media (max-width: 600px) {
+  .listabeneficios {
+    grid-template-columns: 1fr; /* 1 columna en móviles */
+    padding: 0 1rem;
   }
-
-  .beneficiosItem p {
-    font-size: 1.5rem;
+  
+  .containerYBeneficios {
+    padding: 3rem 1rem;
   }
 }
